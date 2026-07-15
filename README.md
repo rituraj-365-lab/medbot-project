@@ -1,10 +1,10 @@
-# 🏥 MedBot – AI Powered Hospital Assistant
+#  MedBot – AI Powered Hospital Assistant
 
 An AI-powered healthcare assistant that helps patients interact with hospital services through an intelligent chatbot. MedBot provides appointment booking, doctor information, hospital details, emergency guidance, and secure cloud-based appointment management using IBM Watson Assistant and IBM Cloudant.
 
 ---
 
-# 📌 Project Overview
+# Project Overview
 
 MedBot is a web-based AI-powered Hospital Assistant developed to simplify patient interaction with healthcare services. The application uses IBM Watson Assistant for intelligent conversations, Flask for backend API development, IBM Cloudant for secure cloud database storage, and Docker for containerized deployment.
 
@@ -12,7 +12,7 @@ The system reduces manual hospital inquiries and improves healthcare accessibili
 
 ---
 
-# ❗ Problem Statement
+# Problem Statement
 
 Many hospitals still rely on manual appointment booking and patient inquiry systems. Patients often experience:
 
@@ -25,7 +25,7 @@ Many hospitals still rely on manual appointment booking and patient inquiry syst
 
 ---
 
-# 💡 Proposed Solution
+#  Proposed Solution
 
 MedBot provides an AI-powered virtual hospital assistant that allows users to:
 
@@ -38,21 +38,21 @@ MedBot provides an AI-powered virtual hospital assistant that allows users to:
 
 ---
 
-# ✨ Features
+#  Features
 
-- 🤖 IBM Watson AI Chatbot
-- 📅 Online Appointment Booking
-- 👨‍⚕️ Doctor Information
-- 🏥 Hospital Information
-- 🚨 Emergency Assistance
-- ☁ IBM Cloudant Database
-- 🌐 Responsive Web Interface
-- 🐍 Flask REST APIs
-- 🐳 Docker Containerization
+-  IBM Watson AI Chatbot
+-  Online Appointment Booking
+-  Doctor Information
+-  Hospital Information
+-  Emergency Assistance
+-  IBM Cloudant Database
+-  Responsive Web Interface
+-  Flask REST APIs
+-  Docker Containerization
 
 ---
 
-# 🛠 Technology Stack
+#  Technology Stack
 
 ## Frontend
 
@@ -87,14 +87,14 @@ MedBot provides an AI-powered virtual hospital assistant that allows users to:
 
 ---
 
-# ☁ IBM Cloud Services Used
+# IBM Cloud Services Used
 
 - IBM Watson Assistant
 - IBM Cloudant NoSQL Database
 
 ---
 
-# 🏗 System Architecture
+# System Architecture
 
 ```
                 User
@@ -114,7 +114,7 @@ MedBot provides an AI-powered virtual hospital assistant that allows users to:
 
 ---
 
-# 📂 Project Structure
+#  Project Structure
 
 ```
 medbot-project/
@@ -144,7 +144,7 @@ medbot-project/
 
 ---
 
-# 🚀 Installation
+#  Installation
 
 ## Clone Repository
 
@@ -264,7 +264,7 @@ http://localhost:5000
 
 ---
 
-# 📡 API Endpoints
+#  API Endpoints
 
 ## Home
 
@@ -327,7 +327,7 @@ Add screenshots here:
 
 ---
 
-# 🌍 Real Life Applications
+# Real Life Applications
 
 - Hospitals
 - Clinics
@@ -338,7 +338,7 @@ Add screenshots here:
 
 ---
 
-# 📈 Future Scope
+#  Future Scope
 
 - Voice Assistant
 - Live Nearby Hospital Finder
@@ -353,7 +353,7 @@ Add screenshots here:
 
 ---
 
-# ⚠ Current Limitations
+#  Current Limitations
 
 - No user authentication
 - Static doctor information
@@ -364,7 +364,7 @@ Add screenshots here:
 
 ---
 
-# 📚 Learning Outcomes
+#  Learning Outcomes
 
 During this project the following concepts were learned:
 
@@ -389,7 +389,7 @@ During this project the following concepts were learned:
 
 
 
-# ⭐ Acknowledgements
+# Acknowledgements
 
 - IBM Watson Assistant
 - IBM Cloudant
