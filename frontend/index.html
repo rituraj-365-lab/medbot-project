@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedBot | AI Powered Hospital Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <i class="fa-solid fa-hospital"></i>
+
+                <span>MedBot</span>
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#services">Services</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+
+                AI Powered Hospital Assistant
+
+            </h1>
+
+            <p>
+                Book appointments, connect with doctors, get hospital information,
+                emergency support and AI-powered healthcare assistance using IBM Watson Assistant.
+            </p>
+
+            <div class="hero-buttons">
+
+                <button id="chatBtn">
+
+                    💬 Start Chat
+
+                </button>
+
+                
+                
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FEATURES ================= -->
+
+    <section id="services" class="services">
+
+        <h2>Our Services</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+
+                <i class="fa-solid fa-calendar-check"></i>
+
+                <h3>Appointment</h3>
+
+                <p>Book hospital appointments quickly.</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-user-doctor"></i>
+
+                <h3>Doctors</h3>
+
+                <p>Search doctors department wise.</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                <h3>Hospital Location</h3>
+
+                <p>Locate nearby hospitals easily.</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-truck-medical"></i>
+
+                <h3>Emergency</h3>
+
+                <p>Emergency contacts and guidance.</p>
+
+            </div>
+
+            <div class="card">
+
+            <i class="fa-solid fa-hospital"></i>
+
+            <h3>Hospital Information</h3>
+
+            <p>Hospital address, timing and Google Maps location.</p>
+
+            </div>
+            <div class="card">
+
+                <i class="fa-solid fa-robot"></i>
+
+                <h3>IBM Watson AI</h3>
+
+                <p>Powered by IBM Watson Assistant.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about" class="about">
+
+        <h2>About MedBot</h2>
+
+        <p>
+            MedBot is an AI-powered hospital assistant developed using IBM Watson Assistant,
+            Flask and IBM Cloudant. It helps patients book appointments, access doctor
+            information, receive emergency guidance and obtain hospital details through
+            an intelligent chatbot.
+
+            </p>
+
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+
+    <section id="contact" class="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>
+
+            📍 Lucknow, Uttar Pradesh
+
+        </p>
+
+        <p>
+
+            ☎ +91 987654xxxx
+
+        </p>
+
+        <p>
+
+            ✉ support@medbot.com
+
+        </p>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+
+            © 2026 MedBot | Powered by IBM Watson Assistant
+
+        </p>
+
+    </footer>
+
+    <script>
+  window.watsonAssistantChatOptions = {
+    integrationID: "af21a3cc-f88b-4816-a94a-61333800ff37", // The ID of this integration.
+    region: "https://integrations.au-syd.assistant.watson.appdomain.cloud", // The region your integration is hosted in.
+    serviceInstanceID: "b4b6da84-6693-404e-97ab-c655020befae", // The ID of your service instance.
+    onLoad: async (instance) => { await instance.render(); }
+  };
+  setTimeout(function(){
+    const t=document.createElement('script');
+    t.src="https://web-chat.global.assistant.watson.appdomain.cloud/versions/" + (window.watsonAssistantChatOptions.clientVersion || 'latest') + "/WatsonAssistantChatEntry.js";
+    document.head.appendChild(t);
+  });
+</script>
+<script>
+document.getElementById("chatBtn").addEventListener("click", function () {
+
+    document.querySelector(".WACLauncher__Button").click();
+
+});
+</script>
+
+</body>
+</html>
